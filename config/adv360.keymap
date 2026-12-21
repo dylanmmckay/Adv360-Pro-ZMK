@@ -393,11 +393,11 @@
         layer_24 {
             display-name = "Base";
             bindings = <
-&kp ESCAPE  &kp N1     &kp N2    &kp N3    &kp N4     &kp N5  &tog 1                                                                 &mo 4        &kp N6  &kp N7  &kp N8     &kp N9    &kp N0    &kp MINUS
-&kp TAB     &kp Q      &kp W     &kp F     &kp P      &kp B   &none                                                                  &none        &kp J   &kp L   &kp U      &kp Y     &kp SEMI  &kp BSLH
-&kp ESC     &kp A      &kp R     &kp S     &kp T      &kp G   &none   &kp LCTRL  &kp C      &kp LGUI      &kp RCTRL                  &none        &kp M   &kp N   &kp E      &kp I     &kp O     &kp SQT
-&kp BSPC    &kp Z      &kp X     &kp C     &kp D      &kp V                      &kp B      &kp PG_UP                                             &kp K   &kp H   &kp COMMA  &kp DOT   &kp FSLH  &kp RET
-&mo 6       &kp GRAVE  &kp CAPS  &kp LEFT  &kp RIGHT          &kp D   &kp SPACE  &kp A      &lt 2 DOLLAR  &one_shot_mod RIGHT_SHIFT  &lt 2 ENTER          &kp UP  &kp DOWN   &kp LBKT  &kp RBKT  &to 0
+&kp ESCAPE      &kp N1     &kp N2    &kp N3    &kp N4     &kp N5  &tog 1                                                                 &mo 4        &kp N6  &kp N7  &kp N8     &kp N9    &kp N0    &kp MINUS
+&kp TAB         &kp Q      &kp W     &kp F     &kp P      &kp B   &none                                                                  &none        &kp J   &kp L   &kp U      &kp Y     &kp SEMI  &kp BSLH
+&kp ESC         &kp A      &kp R     &kp S     &kp T      &kp G   &none   &kp LCTRL  &kp J      &kp LGUI      &kp RCTRL                  &none        &kp M   &kp N   &kp E      &kp I     &kp O     &kp SQT
+&kp H           &kp Z      &kp X     &kp C     &kp D      &kp V                      &kp M      &kp PG_UP                                             &kp K   &kp H   &kp COMMA  &kp DOT   &kp FSLH  &kp RET
+&kp LEFT_SHIFT  &kp GRAVE  &kp CAPS  &kp LEFT  &kp RIGHT          &kp N   &kp SPACE  &kp K      &lt 2 DOLLAR  &one_shot_mod RIGHT_SHIFT  &lt 2 ENTER          &kp UP  &kp DOWN   &kp LBKT  &kp RBKT  &to 0
             >;
         };
     };
